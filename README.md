@@ -27,6 +27,18 @@ The three parts every network needs, the difference between end devices and inte
 
 ---
 
+### Day 2 — Why Do Networks Use Layers?
+*Protocols, the TCP/IP and OSI models, and encapsulation*
+
+What a protocol and a protocol suite are, the four TCP/IP layers and seven OSI layers side by side, and encapsulation (data, segment, packet, frame, bits), explained with the picture of posting a parcel. Ends with a three-question check.
+
+▶ [Watch on YouTube](https://youtu.be/u3kIaLGzve0) · 12:01 ·
+[`videos/Day02_Why_Do_Networks_Use_Layers.mp4`](videos/Day02_Why_Do_Networks_Use_Layers.mp4)
+
+<img src="thumbnails/Day02.png" width="420" alt="Day 2 — Why Do Networks Use Layers?">
+
+---
+
 ## Series outline
 
 | Day | Topic |

@@ -39,6 +39,18 @@ What a protocol and a protocol suite are, the four TCP/IP layers and seven OSI l
 
 ---
 
+### Day 3 — What Happens When You Type a Web Address?
+*DNS, HTTP, e-mail and the six application protocols*
+
+The application layer and the client/server model, then six protocols and their jobs (DNS, HTTP, SMTP, POP/IMAP, FTP and SSH), a DNS lookup step by step, how to read an HTTP request and response, and how an e-mail travels. Ends with a three-question check.
+
+▶ [Watch on YouTube](https://youtu.be/zWNASiZPlLM) · 12:01 ·
+[`videos/Day03_What_Happens_When_You_Type_A_Web_Address.mp4`](videos/Day03_What_Happens_When_You_Type_A_Web_Address.mp4)
+
+<img src="thumbnails/Day03.png" width="420" alt="Day 3 — What Happens When You Type a Web Address?">
+
+---
+
 ## Series outline
 
 | Day | Topic |

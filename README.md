@@ -51,6 +51,18 @@ The application layer and the client/server model, then six protocols and their 
 
 ---
 
+### Day 4 — TCP or UDP? How Data Finds the Right App
+*Ports, TCP versus UDP, and the three-way handshake*
+
+Why one IP address is enough for many apps: port numbers and their three ranges, a simple question that decides between TCP and UDP, the ports worth memorising, and the TCP three-way handshake (SYN, SYN-ACK, ACK). Ends with a three-question check.
+
+▶ [Watch on YouTube](https://youtu.be/N4M3_2WACfw) · 11:04 ·
+[`videos/Day04_TCP_Or_UDP.mp4`](videos/Day04_TCP_Or_UDP.mp4)
+
+<img src="thumbnails/Day04.png" width="420" alt="Day 4 — TCP or UDP?">
+
+---
+
 ## Series outline
 
 | Day | Topic |
